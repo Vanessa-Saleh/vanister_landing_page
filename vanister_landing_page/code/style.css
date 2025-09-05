@@ -1,0 +1,254 @@
+section {
+  /* height: 70vh; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.bg-vpink {
+  background-color: #ede0ea;
+}
+
+.vpink {
+  color: #EFA5D8;
+}
+
+.vdpink {
+  color: #e72dac;
+}
+
+.bg-vdpink {
+  background-color: #e72dac;
+}
+
+.bg-vdrange {
+  background-color: #000000;
+}
+
+.bg-vdblue {
+  background-color: #00295B;
+}
+.card-title, .card-text {
+  margin-bottom: 10px;
+}
+
+.cards-wrapper {
+  display: flex;
+  justify-content: center;
+}
+.card img {
+  max-width: 100%;
+  max-height: 100%;
+  height: 200px; 
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  height: 150px;
+}
+
+.card {
+  height: 400px;
+  margin: 0 0.5em;
+  box-shadow: 2px 6px 8px 0 rgba(22, 22, 26, 0.18);
+  border: none;
+  border-radius: 0;
+}
+
+  .card img {
+    height: 11em;
+  }
+
+.product-image {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.features-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.features-list li::before {
+  content: "✔ ";
+  color:  #595c77;
+}
+.compare-btn {
+margin-top: 20px;
+}
+.compare-modal .modal-body {
+display: flex;
+justify-content: space-between;
+}
+
+.navbar-nav .nav-item {
+  margin: 0 2.0rem; /* Horizontal spacing between items */
+        }
+
+.image-container {
+  width: 100%;
+  height: auto;
+}
+
+.text-overlay {
+  position: absolute;
+  top: 50%;          /* vertically center */
+  left: 50%;         /* horizontally center */
+  transform: translate(-50%, -50%);
+  text-align: center;
+
+  padding: 20px;
+  max-width: 80%;
+}
+
+.nav-link:hover {
+color: #EFA5D8;
+}
+
+.vpink{
+ color: #EFA5D8;
+}
+
+.bg-dcream {
+  background-color: rgb(232, 227, 221) !important;
+}
+
+/* Navbar offset */
+body {
+  scroll-behavior: smooth;
+  padding-top: 56px;
+}
+
+/* Headings */
+h2 {
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+/* Skill cards */
+#skills .card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+#skills .card:hover {
+  transform: scale(1.05);
+}
+
+/* Project cards */
+#projects .card {
+  margin-bottom: 20px;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* CV Section */
+#cv {
+  background: #222;
+}
+#cv a.btn {
+  transition: transform 0.2s, background-color 0.2s;
+}
+#cv a.btn:hover {
+  transform: scale(1.05);
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+.logo-round {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/*Site-wide gradient background */
+:root {
+  --vanister-gradient: linear-gradient(135deg, #ffffff 0%, #f4cfe834 100%);
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--vanister-gradient);
+  background-attachment: fixed;      /* feels premium; remove if janky on mobile */
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+
+footer {
+  background: transparent;
+}
+
+/* If you used Bootstrap bg-* utilities, soften them so they don't block the gradient */
+.bg-light { background-color: rgba(255,255,255,0.65) !important; }
+.bg-white { background-color: rgba(255,255,255,0.8) !important; }
+
+/* Cards: add a soft glassy look (optional) */
+.card {
+  background-color: rgba(255,255,255,0.8);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.6);
+}
+
+/* Navbar readability on top of gradient/hero */
+.navbar {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* Make hero text pop over images */
+.hero .text-overlay h1,
+.hero .text-overlay h2 {
+  color: #1f1f1f;
+}
+
+#contact .section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+#contact .btn-primary {
+  background-color: #EFA5D8;
+  border: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+#contact .btn-primary:hover {
+  background-color: #d66fb4;
+}
+
+
+.stats {
+  background-color: #e72dac;
+  color: white;
+}
+        
+.stat-number {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.details-link {
+  display: inline-block;
+  color: #EFA5D8;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: auto;
+  text-align: left;
+  transition: color 0.3s ease;
+}
+
+.details-link:hover {
+  color: #e75eb9;
+  text-decoration: none;
+}
